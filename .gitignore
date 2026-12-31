@@ -1,0 +1,29 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Medical imaging data & large artifacts
+data/
+test_data/
+womac/
+output/
+*.nii
+*.nii.gz
+*.sas7bdat
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.npy
+
+# IDE & OS metadata
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
